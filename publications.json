@@ -2,6 +2,16 @@
   {
     "y": 2026,
     "first": true,
+    "th": false,
+    "a": "<b>Khamphilung, P.</b>, Littidej, P., Konyai, S., Banluewong, K., & Slack, D. C.",
+    "t": "The sensitivity of measured village form to the delineation method: A six-method Sentinel-2 comparison in Bueng Kan, Thailand",
+    "j": "Remote Sensing",
+    "v": "18(24), 4365",
+    "doi": "10.3390/rs18244365"
+  },
+  {
+    "y": 2026,
+    "first": true,
     "a": "<b>Khamphilung, P.</b>, Littidej, P., Pumhirunroj, B., & Slack, D.",
     "t": "Exploring vegetation–water asynchrony in a flood–drought-prone landscape: Insights from Sentinel-2 and the limitations of predictive modeling",
     "j": "Symmetry",
