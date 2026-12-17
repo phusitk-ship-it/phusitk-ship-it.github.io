@@ -104,6 +104,16 @@ h3.sub{font-family:var(--f-display);font-weight:600;font-size:16px;margin:28px 0
 .pub .doi{font-family:var(--f-mono);font-size:12.5px}
 .tag{font-family:var(--f-mono);font-size:11px;letter-spacing:.05em;padding:1px 6px;border-radius:3px;border:1px solid var(--rule);color:var(--muted);margin-left:6px;white-space:nowrap}
 
+.shelf{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:24px 18px}
+.shelf li{min-width:0}
+.shelf a{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink)}
+.shelf img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:312/442;object-fit:cover;border-radius:3px;background:var(--rule);box-shadow:0 1px 0 var(--rule),0 8px 18px -12px rgba(0,0,0,.45);transition:transform .2s ease}
+.shelf a:hover img{transform:translateY(-3px)}
+.shelf .bt{font-family:var(--f-display);font-weight:600;font-size:15.5px;line-height:1.35;margin-top:8px}
+.shelf .bs{font-size:13.5px;line-height:1.45;color:var(--muted)}
+.shelf .go{font-family:var(--f-mono);font-size:12px;color:var(--accent);margin-top:2px}
+.shelf a:hover .go{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){.shelf img{transition:none}}
 .books{display:grid;gap:14px}
 .book{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;align-items:start;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:18px 20px}
 .book .status{grid-row:span 2;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:3px;background:var(--accent);color:var(--accent-ink);white-space:nowrap}
@@ -153,6 +163,7 @@ footer{border-top:1px solid var(--rule);padding-block:24px 40px;font-family:var(
       <li><a href="#about">เกี่ยวกับ</a></li>
       <li><a href="#research">งานวิจัย</a></li>
       <li><a href="#publications">ผลงาน</a></li>
+      <li><a href="#ebooks">หนังสือ</a></li>
       <li><a href="#teaching">การสอน</a></li>
       <li><a href="#contact">ติดต่อ</a></li>
     </ul>
@@ -232,6 +243,30 @@ footer{border-top:1px solid var(--rule);padding-block:24px 40px;font-family:var(
       </div>
       <div class="pubs" id="pubs"></div>
       <p class="note">ผลงานก่อนปี 2024 บางรายการตีพิมพ์ภายใต้ชื่อเดิม Khamphilung, S.</p>
+    </div>
+  </section>
+
+  <section id="ebooks">
+    <div class="label"><h2>หนังสือ ebook</h2><p>Books on MEB</p></div>
+    <div class="body">
+      <p class="note" style="margin-top:0">อ่านตัวอย่างและซื้อได้ที่ร้าน MEB</p>
+      <ul class="shelf">
+        <li><a href="https://www.mebmarket.com/ebook-490292-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1-%E0%B8%A7%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%8C%E0%B8%A0%E0%B8%B9%E0%B8%A1%E0%B8%B4%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B8%9A%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A7%E0%B8%94%E0%B9%8C%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-Google-Earth-Engine" target="_blank" rel="noopener">
+          <img src="https://cdn-local.mebmarket.com/meb/server1/490292/Thumbnail/book_detail_large.gif?2" alt="ปกหนังสือ นักสืบดาวเทียม" width="312" height="442" loading="lazy" referrerpolicy="no-referrer">
+          <span class="bt">นักสืบดาวเทียม</span><span class="bs">วิเคราะห์ภูมิสารสนเทศบนคลาวด์ด้วย Google Earth Engine</span><span class="go">ดูใน MEB →</span></a></li>
+        <li><a href="https://www.mebmarket.com/ebook-492110-%E0%B8%AD%E0%B8%99%E0%B8%B8%E0%B8%81%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1-Satellite-Image-Time-Series-Analysis" target="_blank" rel="noopener">
+          <img src="https://cdn-local.mebmarket.com/meb/server1/492110/Thumbnail/book_detail_large.gif?2" alt="ปกหนังสือ อนุกรมเวลาภาพถ่ายดาวเทียม" width="312" height="442" loading="lazy" referrerpolicy="no-referrer">
+          <span class="bt">อนุกรมเวลาภาพถ่ายดาวเทียม</span><span class="bs">Satellite Image Time Series Analysis</span><span class="go">ดูใน MEB →</span></a></li>
+        <li><a href="https://www.mebmarket.com/ebook-489950-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%9C%E0%B8%A5%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1-Satellite-Image-Processing" target="_blank" rel="noopener">
+          <img src="https://cdn-local.mebmarket.com/meb/server1/489950/Thumbnail/book_detail_large.gif?2" alt="ปกหนังสือ การประมวลผลภาพถ่ายดาวเทียม" width="312" height="442" loading="lazy" referrerpolicy="no-referrer">
+          <span class="bt">การประมวลผลภาพถ่ายดาวเทียม</span><span class="bs">Satellite Image Processing</span><span class="go">ดูใน MEB →</span></a></li>
+        <li><a href="https://www.mebmarket.com/ebook-489945-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B0%E0%B9%84%E0%B8%81%E0%B8%A5-Remote-Sensing-Principles-Data-and-Practice" target="_blank" rel="noopener">
+          <img src="https://cdn-local.mebmarket.com/meb/server1/489945/Thumbnail/book_detail_large.gif?2" alt="ปกหนังสือ การรับรู้จากระยะไกล" width="312" height="442" loading="lazy" referrerpolicy="no-referrer">
+          <span class="bt">การรับรู้จากระยะไกล</span><span class="bs">Remote Sensing: Principles, Data and Practice</span><span class="go">ดูใน MEB →</span></a></li>
+        <li><a href="https://www.mebmarket.com/ebook-432210-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B0%E0%B9%84%E0%B8%81%E0%B8%A5%E0%B9%84%E0%B8%A1%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%9F" target="_blank" rel="noopener">
+          <img src="https://cdn-local.mebmarket.com/meb/server1/432210/Thumbnail/book_detail_large.gif?2" alt="ปกหนังสือ การรับรู้จากระยะไกลไมโครเวฟ" width="312" height="442" loading="lazy" referrerpolicy="no-referrer">
+          <span class="bt">การรับรู้จากระยะไกลไมโครเวฟ</span><span class="bs">Microwave Remote Sensing</span><span class="go">ดูใน MEB →</span></a></li>
+      </ul>
     </div>
   </section>
 
