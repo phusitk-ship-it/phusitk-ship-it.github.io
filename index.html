@@ -350,7 +350,7 @@ function renderPubs(f){
   const years=[...new Set(list.map(p=>p.y))];
   box.innerHTML=years.map(y=>'<div class="yeargroup"><div class="y">'+y+'</div><ol>'+
     list.filter(p=>p.y===y).map(p=>'<li class="pub"><span class="t">'+p.t+(p.th?'<span class="tag">TH</span>':'')+'</span><span class="a">'+p.a+'</span> <span class="j">'+p.j+'</span>'+(p.v?', '+p.v:'')+'.'+
-      (p.doi?' <a class="doi" href="https://doi.org/'+p.doi+'" target="_blank" rel="noopener">doi:'+p.doi+'</a>':'')+'</li>').join('')+'</ol></div>').join('');
+      (p.doi?' <a class="doi" href="https://doi.org/'+p.doi+'" target="_blank" rel="noopener">doi:'+p.doi+'</a>':'')+(p.url?' · <a class="doi" href="'+p.url+'" target="_blank" rel="noopener">อ่านบทความ →</a>':'')+'</li>').join('')+'</ol></div>').join('');
 }
 fetch('publications.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{PUBS=d;renderPubs('all')}).catch(()=>{document.getElementById('pubs').textContent='ไม่สามารถโหลดรายการผลงานได้';});
 document.querySelectorAll('.pubbar button').forEach(b=>b.addEventListener('click',()=>{
