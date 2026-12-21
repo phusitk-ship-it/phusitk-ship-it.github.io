@@ -97,6 +97,8 @@ h3.sub{font-family:var(--f-display);font-weight:600;font-size:16px;margin:28px 0
 .yeargroup .y{font-family:var(--f-display);font-weight:700;font-size:20px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.5}
 .yeargroup ol{list-style:none;margin:0;padding:0;display:grid;gap:14px;min-width:0}
 .pub{font-size:15px;line-height:1.65;min-width:0;overflow-wrap:anywhere}
+.pub{position:relative;padding-left:20px}
+.pub::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--accent)}
 .pub .t{display:block;font-weight:600;color:var(--ink)}
 .pub .a{color:var(--muted)}
 .pub .a b{color:var(--ink);font-weight:600}
@@ -355,7 +357,7 @@ function renderPubs(f){
   const list=PUBS.filter(p=>f==='all'||(f==='first'&&p.first)||(f==='since2020'&&p.y>=2020));
   const years=[...new Set(list.map(p=>p.y))];
   box.innerHTML=years.map(y=>'<div class="yeargroup"><div class="y">'+y+'</div><ol>'+
-    list.filter(p=>p.y===y).map(p=>'<li class="pub"><span class="t">'+p.t+(p.th?'<span class="tag">TH</span>':'')+'</span><span class="a">'+p.a+'</span> <span class="j">'+p.j+'</span>'+(p.v?', '+p.v:'')+'.'+
+    list.filter(p=>p.y===y).map(p=>'<li class="pub"><span class="t">'+p.t+(p.th?'<span class="tag">TH</span>':'')+(p.kind?'<span class="tag">'+p.kind+'</span>':'')+'</span><span class="a">'+p.a+'</span> <span class="j">'+p.j+'</span>'+(p.v?', '+p.v:'')+'.'+
       (p.doi?' <a class="doi" href="https://doi.org/'+p.doi+'" target="_blank" rel="noopener">doi:'+p.doi+'</a>':'')+(p.url?' · <a class="doi" href="'+p.url+'" target="_blank" rel="noopener">อ่านบทความ →</a>':'')+'</li>').join('')+'</ol></div>').join('');
 }
 fetch('publications.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{PUBS=d;renderPubs('all')}).catch(()=>{document.getElementById('pubs').textContent='ไม่สามารถโหลดรายการผลงานได้';});

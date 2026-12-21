@@ -83,17 +83,19 @@
     "a": "<b>Khamphilung, S.</b>",
     "t": "Dong Ra Nang National Forest change detection using multi-temporal Landsat 7 ETM+ imagery by using CART classification: Object-oriented approach",
     "j": "Current Applied Science and Technology",
-    "v": "318–336",
-    "th": false
+    "v": "21(2), 318–336",
+    "th": false,
+    "url": "https://li01.tci-thaijo.org/index.php/cast/article/view/247944"
   },
   {
     "y": 2021,
     "first": true,
     "th": true,
     "a": "<b>คำพิลัง, โสภณวิชญ์</b>",
-    "t": "การเปรียบเทียบการจำแนกภาพถ่ายดาวเทียมแบบกำกับควบคุมโดยการเลือกกลุ่มตัวอย่างจากวัตถุภาพและจากจุดตัวอย่างแบบเวกเตอร์: กระบวนการจำแนกแบบเชิงวัตถุ",
+    "t": "การเปรียบเทียบกระบวนการจำแนกภาพถ่ายดาวเทียมแบบ Nearest Neighbor (NN) โดยการเลือกกลุ่มตัวอย่างจากวัตถุภาพและข้อมูลเวกเตอร์แบบจุด: กระบวนการจำแนกแบบเชิงวัตถุ",
     "j": "วารสารวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยมหาสารคาม",
-    "v": "40(3), 333–340"
+    "v": "40(3), 332–339",
+    "url": "https://li01.tci-thaijo.org/index.php/scimsujournal/article/view/248376"
   },
   {
     "y": 2017,
@@ -121,6 +123,25 @@
     "j": "International Journal of Geoinformatics",
     "v": "9(3), 59–68",
     "th": false
+  },
+  {
+    "y": 2012,
+    "first": true,
+    "th": false,
+    "kind": "Conference",
+    "a": "<b>Khamphilung, S.</b>, Strobl, J., & Tiede, D.",
+    "t": "Village forms classification using object based image analysis",
+    "j": "Proceedings of the 33rd Asian Conference on Remote Sensing (ACRS 2012), Pattaya, Thailand",
+    "v": "p. 377"
+  },
+  {
+    "y": 2012,
+    "first": true,
+    "th": false,
+    "kind": "Article",
+    "a": "<b>Khamphilung, S.</b>, Xiao, C., & Merschdorf, H.",
+    "t": "GIScience trends related to globalization",
+    "j": "GeoWorld (online)"
   },
   {
     "y": 2012,
